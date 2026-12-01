@@ -4,7 +4,7 @@
     "marketing@anthropic-plugin-directory": true,
     "remotion@anthropic-plugin-directory": true,
     "design@anthropic-plugin-directory": true,
-    "superpowers@anthropic-plugin-directory": true,
-    "github@anthropic-plugin-directory": true
+    "github@anthropic-plugin-directory": true,
+    "context7@claude-plugins-official": true
   }
 }
