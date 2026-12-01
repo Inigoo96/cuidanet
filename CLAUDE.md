@@ -57,3 +57,5 @@ Marcos (DAM, Ciber, Redes), Andrew (DAM, Redes) e Iñigo (DAM, Ciber) — los tr
 
 ## Entorno
 Desarrollo en Windows. Preferir comandos y scripts multiplataforma (npm scripts, etc.) frente a los que solo funcionan en una shell concreta.
+
+@servidor-mcp/CLAUDE.md

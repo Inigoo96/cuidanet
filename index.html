@@ -9,7 +9,7 @@
     OJO: frame-ancestors, HSTS y X-Content-Type-Options NO funcionan en <meta>;
     van como cabeceras del hosting (ver LEEME.md).
   -->
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; form-action 'self' mailto:; base-uri 'none'; object-src 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; form-action 'self' mailto:; connect-src http://127.0.0.1:8787; base-uri 'none'; object-src 'none'">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="theme-color" content="#05070D">
   <meta name="color-scheme" content="dark">
@@ -543,5 +543,9 @@
       <p class="pie__legal">© Cuidanet</p>
     </div>
   </footer>
+
+  <!-- Chatbot con RAG: necesita el servidor local encendido (uv run chat/servidor_chat.py, dentro de servidor-mcp/) -->
+  <link rel="stylesheet" href="servidor-mcp/chat/chatbot.css">
+  <script src="servidor-mcp/chat/chatbot.js" defer></script>
 </body>
 </html>

@@ -11,3 +11,7 @@ node_modules/
 .DS_Store
 Thumbs.db
 *.log
+
+# Servidor MCP (scaffold del curso)
+servidor-mcp/.env
+servidor-mcp/.venv/
