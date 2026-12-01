@@ -8,6 +8,11 @@ from pathlib import Path
 
 tmp = Path(tempfile.mkdtemp())
 shutil.copy(Path(__file__).resolve().parent / "ejemplo" / "mensajes.json", tmp / "mensajes.json")
+# La bandeja real puede estar ya clasificada (práctica 1): la copia empieza siempre sin clasificar
+_copia = json.loads((tmp / "mensajes.json").read_text(encoding="utf-8"))
+for _m in _copia:
+    _m["tipo"], _m["urgente"], _m["respuesta"] = None, False, ""
+(tmp / "mensajes.json").write_text(json.dumps(_copia, ensure_ascii=False), encoding="utf-8")
 os.environ["BANDEJA"] = str(tmp / "mensajes.json")
 os.environ["BANDEJA_HTML"] = str(tmp / "bandeja.html")
 
