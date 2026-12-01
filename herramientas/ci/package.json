@@ -9,7 +9,7 @@
     "todo": "npm run comprobar && npm run html && npm run humo"
   },
   "devDependencies": {
-    "html-validate": "11.21.1",
-    "playwright-core": "1.49.1"
+    "html-validate": "11.23.0",
+    "playwright-core": "1.65.1"
   }
 }
